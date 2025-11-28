@@ -1,0 +1,285 @@
+body{
+    background: #0c0c0c;
+}
+.cs_hero.cs_style_1 {
+    padding: 155px 0 80px;
+    min-height: 300px;
+    position: relative;
+}
+.cs_hero.cs_style_1::after{
+    content: '';
+    width: 100%;
+    height: 100%;
+    position: absolute;
+    left: 0;
+    top: 0;
+    background: rgba(1, 1, 1, 0.7);
+}
+.cs_hero.cs_style_1 .cs_hero_content{
+    position: relative;
+    z-index: 1;
+}
+.cs_site_header.cs_style_1.cs_sticky_active {
+    background-color: #010101;
+}
+.cs_primary_bg,
+.cs_gray2_bg {
+    /* background-color: #172022; */
+    background-color: #010101;
+}
+.cs_site_brand img {
+    max-width: 250px;
+}
+.home-hero-main{
+    margin-top: -135px;
+}
+.cs_section_title{
+    color: #cf9f36;
+}
+.cs_btn.cs_style_1 {
+    border-color: #cf9f36;
+    color: #cf9f36;
+}
+
+  :root {
+    /* Warm metallic gold stops */
+    --gold-1: #B97120;
+    --gold-2: #F3D466;
+    --gold-3: #96591A;
+    --gold-4: #F3D466;
+    --gold-5: #712B08;
+  }
+
+
+  .gold-text {
+ background:
+      /* highlight sweep */
+      linear-gradient(100deg, rgba(255,255,255,0.75), rgba(255,255,255,0) 30%) center/200% 200%,
+      /* metallic base */
+      linear-gradient(105deg, #7a550f, #f7d98a 20%, #c08b1d 40%, #fff2b0 60%, #c08b1d 80%, #7a550f);
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+
+    /* subtle banding texture */
+    filter: contrast(105%) saturate(105%);
+    position: relative;
+    position: relative;
+    display: inline-block;
+  }
+
+.gold-text::after {
+    /* content: "";
+    position: absolute;
+    inset: 0;
+    pointer-events: none; */
+
+    /* diagonal white sheen */
+    /* background:
+      linear-gradient(115deg,
+        rgba(255,255,255,0) 35%,
+        rgba(255,255,255,0.75) 50%,
+        rgba(255,255,255,0) 65%
+      );
+    mix-blend-mode: screen; */
+
+    /* Use a mask so the sheen only covers the text shape */
+    /* -webkit-mask: inherit; 
+    mask: inherit;
+    animation: sweep 2.75s linear infinite; */
+  }
+
+  /* @keyframes sweep {
+    from { transform: translateX(-120%); }
+    to   { transform: translateX(120%); }
+  } */
+  /* Fallback for older browsers that don't support background-clip:text */
+  @supports not ((background-clip: text) or (-webkit-background-clip: text)) {
+    .gold-text {
+      color: #d4af37; /* flat gold fallback */
+      text-shadow: none;
+    }
+  }
+
+.cs_btn.cs_style_1::before {
+    background: #B97120;
+    background: linear-gradient(276deg, rgba(185, 113, 32, 1) 0%, rgba(243, 212, 102, 1) 77%, rgba(150, 89, 26, 1) 94%, rgba(113, 43, 8, 1) 100%);
+}
+
+@media (min-width: 1200px){
+    .cs_site_header.cs_style_1 .cs_dropdown_list {
+        width: 220px;
+        background-color: #172022;
+        border-top: 2px solid #010101;
+    }
+}
+.cs_card.cs_style_1 .cs_property_features{
+    color: #ffffff;
+}
+.cs_iconbox_info p,
+.cs_card.cs_style_1 .cs_property_location_text {
+    color: #959595;
+}
+.cs_iconbox.cs_style_2 .cs_iconbox_icon {
+    border: 1px solid #cf9f36;
+    color: #cf9f36;
+}
+.cs_iconbox.cs_style_2:hover .cs_iconbox_icon {
+    border-color: #cf9f36;
+    color: var(--white-color);
+}
+.cs_iconbox.cs_style_2 .cs_iconbox_icon::before{
+    background: #B97120;
+    background: linear-gradient(276deg, rgba(185, 113, 32, 1) 0%, rgba(243, 212, 102, 1) 77%, rgba(150, 89, 26, 1) 94%, rgba(113, 43, 8, 1) 100%);
+}
+.cs_rating {
+    color: #cf9f36;
+}
+.cs_hover_show_arrows:hover .cs_slider_arrows.cs_style_1 {
+    color: #cf9f36;
+}
+
+@media (max-width: 1199px){
+    .cs_site_header.cs_style_1 .cs_nav .cs_nav_list_wrap{
+        background: #010101;
+    }
+    .cs_site_header.cs_style_1 .cs_nav .cs_nav_list {
+        height: calc(100% - 95px);
+    }
+}
+
+.cs_scrollup_btn {
+    color: #cf9f36;
+    background-color: #010101;
+    border: 2px solid var(--primary-color);
+}
+.cs_scrollup_btn:hover {
+    color: #010101;
+    background-color: #cf9f36;
+    border-color: #cf9f36;
+}
+.only_mobile{
+    display: none !important;
+}
+.cs_sidebar.cs_style_3 .cs_contact_form .cs_form_field,
+.cs_contact_form .cs_form_field,
+.cs_form_field,
+.full .ts-control,
+.cs_sidebar.cs_style_1 .cs_property_location .ts-control,
+.cs_contact_form .ts-control,
+.cs_contact_form.cs_type_1 .cs_form_field {
+    background: #1d1d26;
+    border-color: #292932;
+}
+.cs_single_property_content {
+    border-color:  #010101;
+    background: #010101;
+}
+
+.ts-control, .ts-control input, .ts-dropdown,
+.cs_contact_form .ts-control{
+    color: #ffffff;
+}
+.cs_text_btn.cs_style_1{
+    color: #cf9f36;
+}
+.cs_custom_checkbox input:checked + label::before{
+    background-color: #cf9f36;
+    border-color: #cf9f36;
+}
+.cs_pagination_box .cs_pagination_item{
+    background-color: #010101;
+}
+.cs_pagination_box .cs_pagination_item.active {
+    background-color: #cf9f36;
+    color: var(--white-color);
+}
+.cs_pagination_box a.cs_pagination_item:hover {
+    background-color: #0c0c0c;
+    border: 1px solid#cf9f36;
+    color: #cf9f36;
+}
+.ts-dropdown,
+.ts-control, .ts-wrapper.single.input-active .ts-control {
+    background: #010101;
+}
+.ts-dropdown .option.active{
+    background-color: #cf9f36;
+    color: #010101;
+}
+.cs_location_map iframe {
+    min-height: 280px;
+}
+.cs_property_details .cs_property_features_list {
+    grid-template-columns: repeat(3, 1fr);
+}
+.cs_admin_iconbox{
+    background: #010101;
+}
+.cs_profile_menu {
+    border-color:  #292932;
+}
+.cs_property_table tr:nth-child(even) {
+    background: #010101;
+}
+.cs_dashboard_nav li.active, .cs_dashboard_nav li:hover{
+    color: #cf9f36;
+}
+.cs_property_header_left .cs_property_img_logo{
+    width: 120px;
+    height: 120px;
+    margin-right: 15px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+}
+.cs_property_details .cs_property_tags {
+    padding: 10px 14px;
+    backdrop-filter: blur(20px);
+    display: inline-block;
+    background: #010101;
+    margin-bottom: 10px;
+}
+@media (max-width: 767.98px){
+    .only_mobile{
+        display: flex !important;
+    }
+    .cs_site_header.cs_style_1 .cs_right_nav_list{
+        padding-left: 18px;
+        padding-right: 18px;
+    }
+    .cs_hero.cs_style_1 {
+        padding: 99px 0 55px;
+        min-height: 246px;
+    }
+    .cs_fs_61 {
+        font-size: 32px;
+    }
+    .home-hero-main {
+        margin-top: -90px;
+    }
+    .cs_height_lg_80 {
+        height: 32px;
+    }
+    .cs_fs_49 {
+        font-size: 32px;
+    }
+    .cs_slider_arrows.cs_style_1.cs_type_2{
+        color: #959595;
+    }
+    .cs_iconbox.cs_style_1{
+        text-align: center;
+        align-items: center;
+    }
+    .cs_section_title{
+        text-align: center;
+    }
+    .cs_slider_arrows.cs_style_1 .cs_right_arrow svg,
+    .cs_slider_arrows.cs_style_1 .cs_left_arrow svg {
+        width: 28px;
+    }
+    .cs_hero.cs_style_1::after {
+        background: rgb(1 1 1 / 80%);
+    }
+}
